@@ -1,6 +1,22 @@
+<div align="center">
+
 # Enterprise Network & Security Engineering Labs
 
+**Enterprise Networking · Network Security · Hands-on Troubleshooting**
+
+![Cisco: Packet Tracer](https://img.shields.io/static/v1?label=Cisco&message=Packet%20Tracer&color=1BA0D7&style=flat-square) ![Network: Routing & Switching](https://img.shields.io/static/v1?label=Network&message=Routing%20%26%20Switching&color=2563EB&style=flat-square) ![Security: ACL & Firewall](https://img.shields.io/static/v1?label=Security&message=ACL%20%26%20Firewall&color=0F766E&style=flat-square)
+
+[Lab progress](#lab-progress) · [Network topology](#latest-topology--lab-04) · [Technical skills](#skills-practiced) · [Next steps](#next-steps)
+
+</div>
+
+---
+
 **Cisco Packet Tracer | Hands-on Networking & Security Portfolio**
+
+| 4 progressive labs | VLAN 10 / 20 / 30 | Cisco ASA 5505 |
+|:---:|:---:|:---:|
+| Routing to firewall integration | Network segmentation | Firewall fundamentals |
 
 A progressive series of simulated enterprise-network labs covering VLAN segmentation, routing, access control, DHCP, NAT/PAT, and Cisco ASA firewall fundamentals. Each lab builds on the previous topology and documents configurations, validation results, troubleshooting, and lessons learned.
 
@@ -40,15 +56,25 @@ A progressive series of simulated enterprise-network labs covering VLAN segmenta
 
 Cisco Packet Tracer · Cisco IOS CLI · Cisco ASA 5505 CLI
 
-## Notes
+## Lab Scope & Limitations
 
 - IP addresses are lab addresses, not public production services. `203.0.113.0/24` and `198.51.100.0/24` are documentation networks; `198.18.0.0/15` is reserved for benchmarking/testing.
 - **LAB 04 is partially completed:** a configured NAT rule and default route do not prove successful end-to-end forwarding.
-- The LAB 04 folder in this update contains the actual topology image and its report. Existing LAB 01–03 folders should remain unchanged in your GitHub repository.
-- Packet Tracer `.pkt` files should be uploaded separately when available; this package does not invent or replace a project file.
+- The LAB 04 folder contains the actual topology image and its report.
+- Packet Tracer `.pkt` files can be added separately when available.
 
 ## Next Steps
 
 1. Diagnose ASA traffic forwarding and return-path handling.
 2. Verify end-to-end traffic and NAT translations.
 3. Add a DMZ and validate its access restrictions in a future lab.
+
+---
+
+<div align="center">
+
+**Melih Mert Kaya** · Network & Cybersecurity Portfolio
+
+[Enterprise Networking](https://github.com/melihmertkaya/enterprise-network-security-lab) · [Packet Analysis](https://github.com/melihmertkaya/Wireshark-Network-Security-Analysis) · [SOC Monitoring](https://github.com/melihmertkaya/Splunk-SIEM-SOC-Monitoring)
+
+</div>
