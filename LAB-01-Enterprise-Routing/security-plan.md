@@ -1,4 +1,6 @@
-# ACL Change Plan — Pending Approval and Implementation
+# ACL Change Plan — Lab 01 baseline proposal
+
+> Historical pre-change plan; see [Lab 02](../LAB-02-Extended-ACL/README.md) for later implementation evidence.
 
 ## Business requirement
 Prevent VLAN 10 clients (`10.10.10.0/24`) from initiating IP traffic to VLAN 20 (`192.168.1.0/24`) while preserving other permitted paths, including the remote network `172.16.10.0/24`.

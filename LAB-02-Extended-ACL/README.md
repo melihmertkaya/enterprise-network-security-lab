@@ -125,3 +125,6 @@ Verify restored connectivity from PC1 to PC2. Reapply the ACL if continuing the 
 ## Next step
 
 Capture the remaining CLI and ping evidence, then save the modified Packet Tracer topology under a new filename. **Do not reuse the Lab 01 `.pkt` file as evidence of ACL configuration without verifying that the ACL is saved in it.**
+
+
+[Evidence inventory](evidence/README.md) · [Portfolio overview](../README.md)

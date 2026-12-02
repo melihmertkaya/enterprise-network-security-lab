@@ -51,7 +51,7 @@ Planned checks: ACL attachment and direction; blocked/allowed ping tests; `show 
 - [`evidence/router1-running-config.png`](evidence/router1-running-config.png) — Router1 running configuration screenshot
 - [`evidence/router2-routing-table.png`](evidence/router2-routing-table.png) — Router2 routing table screenshot
 - [`test-results.md`](test-results.md) — baseline test log and evidence limitations
-- [`configurations/README.md`](configurations/README.md) — configuration extraction status
+- Full text configuration exports are not present; see the CLI evidence above.
 
 ## Next steps
 

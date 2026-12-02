@@ -14,7 +14,7 @@
 
 **Cisco Packet Tracer | Hands-on Networking & Security Portfolio**
 
-| 4 progressive labs | VLAN 10 / 20 / 30 | Cisco ASA 5505 |
+| 4 progressive labs | VLAN segmentation | Cisco ASA 5505 |
 |:---:|:---:|:---:|
 | Routing to firewall integration | Network segmentation | Firewall fundamentals |
 
@@ -26,10 +26,22 @@ A progressive series of simulated enterprise-network labs covering VLAN segmenta
 
 | Lab | Topic | Work performed | Verification |
 | --- | --- | --- | --- |
-| **LAB 01** | Enterprise Routing & VLANs | VLAN 10/20/30, trunking, router-on-a-stick, inter-VLAN and static routing | Baseline connectivity tested |
-| **LAB 02** | Extended ACL | Applied `BLOCK_VLAN10_TO_VLAN20` inbound on Router1 VLAN 10 subinterface | VLAN 10 → VLAN 20 blocked; permitted paths tested |
-| **LAB 03** | DHCP & NAT/PAT | DHCP for two VLANs, ISP simulation, router-based PAT | DHCP assignments and NAT translations observed |
+| **[LAB 01](LAB-01-Enterprise-Routing/README.md)** | Enterprise Routing & VLANs | VLAN 10/20, trunking, router-on-a-stick, inter-VLAN and static routing | Baseline connectivity tested |
+| **[LAB 02](LAB-02-Extended-ACL/README.md)** | Extended ACL | Applied `BLOCK_VLAN10_TO_VLAN20` inbound on Router1 VLAN 10 subinterface | ACL attachment evidenced; connectivity outcomes reported |
+| **[LAB 03](LAB-03-DHCP-NAT/README.md)** | DHCP & NAT/PAT | DHCP for two VLANs, ISP simulation, router-based PAT | DHCP assignments and NAT translations observed |
 | **[LAB 04](LAB-04-ASA-Firewall/README.md)** | Cisco ASA 5505 Firewall | Added ASA inside/outside zones, default route and Dynamic PAT; diagnosed addressing errors | Inside PC → ASA **PASS**; outside reachability **UNRESOLVED** |
+
+## Repository structure
+
+```text
+LAB-01-Enterprise-Routing/  # baseline topology, Packet Tracer project, evidence
+LAB-02-Extended-ACL/        # ACL report and evidence
+LAB-03-DHCP-NAT/            # DHCP/NAT report, configuration notes and evidence
+LAB-04-ASA-Firewall/        # firewall report and topology
+shared-evidence/            # CLI screenshot with unconfirmed lab attribution
+```
+
+[Additional CLI screenshot](shared-evidence/router1-cli-session.png) is preserved separately because its exact lab attribution has not been verified.
 
 ## Network Evolution
 
